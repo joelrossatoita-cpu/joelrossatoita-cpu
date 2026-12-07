@@ -1,6 +1,6 @@
-### Olá, eu sou o Joel 👋
+### 
 
-Estudante de engenharia no **ITA** (Instituto Tecnológico de Aeronáutica). Construo produtos AI-native, principalmente para educação, e gosto de transformar processos manuais em software.
+Me chamo Joel, estudante de engenharia no **ITA** (Instituto Tecnológico de Aeronáutica). Meu foco atual é a produção de projetos AI-native e mudar a ideia como visualizo processos na era da IA.
 
 #### Projetos em destaque
 
@@ -8,8 +8,7 @@ Estudante de engenharia no **ITA** (Instituto Tecnológico de Aeronáutica). Con
 |---|---|---|
 | [selfmade](https://github.com/joelrossatoita-cpu/selfmade) | Landing page da selfmade | [site](https://selfmade-hazel.vercel.app) |
 | [ravena](https://github.com/joelrossatoita-cpu/ravena) | Site institucional da Ravena | [site](https://ravena-beta.vercel.app) |
-| [Estudos em C no ITA](https://github.com/joelrossatoita-cpu/Estudos-em-Linguagem-C-no-ITA) | Labs de CES-10 e CES-11: estruturas de dados e algoritmos em C | — |
-| [qui28-termodinamica](https://github.com/joelrossatoita-cpu/qui28-termodinamica) | Workflow de estudos de termodinâmica com Claude Code | — |
+| [Estudos em C no ITA](https://github.com/joelrossatoita-cpu/Estudos-em-Linguagem-C-no-ITA) | Tarefas realizadas para o curso de CES-11 no ITA: estruturas de dados e algoritmos em C | — |
 
 #### Ferramentas
 
